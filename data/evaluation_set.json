@@ -1,0 +1,497 @@
+[
+  {
+    "question_id": "EVAL-001",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "HR",
+    "question": "How many days per week can Northwind Retail corporate HQ staff work remotely?",
+    "expected_answer": "Northwind Retail corporate HQ staff may work remotely up to 2 days per week (Tuesday and Thursday).",
+    "expected_sources": [
+      {
+        "title": "Remote and Hybrid Work Policy",
+        "section": "1. Eligibility and Weekly Cadence"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "single-document answer"
+  },
+  {
+    "question_id": "EVAL-002",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "IT",
+    "question": "What is the minimum passphrase length required by Northwind Logistics IT?",
+    "expected_answer": "Northwind Logistics requires 16-character passphrases and hardware FIDO2 security keys for warehouse WMS scanners.",
+    "expected_sources": [
+      {
+        "title": "IT Password and MFA Standard",
+        "section": "1. Passphrase and MFA Rules"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "single-document answer"
+  },
+  {
+    "question_id": "EVAL-003",
+    "company": "Northwind Retail",
+    "role": "Department Admin",
+    "department": "Legal",
+    "question": "What is the maximum vendor gift value employees at Northwind Retail may accept?",
+    "expected_answer": "Employees at Northwind Retail may not accept vendor gifts exceeding INR 2,000 in value.",
+    "expected_sources": [
+      {
+        "title": "Northwind Retail Anti-Bribery and Gifts Hospitality Policy",
+        "section": "1. Policy Overview"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "single-document answer"
+  },
+  {
+    "question_id": "EVAL-004",
+    "company": "Northwind Logistics",
+    "role": "Manager",
+    "department": "Operations",
+    "question": "What is the maximum annual certification sponsorship amount at Northwind Logistics?",
+    "expected_answer": "Northwind Logistics sponsors up to INR 50,000 per financial year for approved certifications.",
+    "expected_sources": [
+      {
+        "title": "Northwind Logistics Learning and Certification Reimbursement Policy",
+        "section": "1. Policy Overview"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "single-document answer"
+  },
+  {
+    "question_id": "EVAL-005",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "HR",
+    "question": "For a Northwind Retail business trip, what is the meal limit, claim submission deadline, and corporate card restriction?",
+    "expected_answer": "Daily meals are capped at INR 2,400, expense claims must be submitted within 14 calendar days, and corporate cards are strictly for business expenses.",
+    "expected_sources": [
+      {
+        "title": "Travel and Expense Reimbursement Policy",
+        "section": "1. Expense Limits"
+      },
+      {
+        "title": "Travel and Expense Reimbursement Policy",
+        "section": "2. Claim Submission Deadline"
+      },
+      {
+        "title": "Northwind Retail Corporate Credit Card Usage Policy",
+        "section": "1. Policy Overview"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "answer spread across several documents"
+  },
+  {
+    "question_id": "EVAL-006",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "IT",
+    "question": "What are the Northwind Logistics password rules, lockout threshold, and VPN requirements?",
+    "expected_answer": "Northwind Logistics requires 16-character passphrases with FIDO2 keys, locks accounts for 15 minutes after 5 failed attempts, and requires device posture compliance and disk encryption for VPN.",
+    "expected_sources": [
+      {
+        "title": "IT Password and MFA Standard",
+        "section": "1. Passphrase and MFA Rules"
+      },
+      {
+        "title": "IT Password and MFA Standard",
+        "section": "2. Lockout Threshold"
+      },
+      {
+        "title": "Northwind Logistics VPN and Zero-Trust Network Access Guide",
+        "section": "1. Policy Overview"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "answer spread across several documents"
+  },
+  {
+    "question_id": "EVAL-007",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "Operations",
+    "question": "What is the Northwind Retail remote work stipend and certification sponsorship budget?",
+    "expected_answer": "Northwind Retail provides a one-time ergonomic desk stipend of INR 20,000 and up to INR 50,000 per year for approved certifications.",
+    "expected_sources": [
+      {
+        "title": "Remote and Hybrid Work Policy",
+        "section": "2. Home Office Stipend"
+      },
+      {
+        "title": "Northwind Retail Learning and Certification Reimbursement Policy",
+        "section": "1. Policy Overview"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "answer spread across several documents"
+  },
+  {
+    "question_id": "EVAL-008",
+    "company": "Northwind Logistics",
+    "role": "Department Admin",
+    "department": "Finance",
+    "question": "What are the Northwind Logistics petty cash cap and vendor GST compliance requirements?",
+    "expected_answer": "Petty cash is capped at INR 2,500 per voucher, and domestic suppliers must provide active GSTIN, MSME declaration, and cancelled cheque verification.",
+    "expected_sources": [
+      {
+        "title": "Northwind Logistics Petty Cash and Store Imprest Rules",
+        "section": "1. Policy Overview"
+      },
+      {
+        "title": "Northwind Logistics Finance Vendor Onboarding and GST Compliance",
+        "section": "1. Departmental Standard Operating Procedure"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "answer spread across several documents"
+  },
+  {
+    "question_id": "EVAL-009",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "Operations",
+    "question": "What is the night shift allowance per shift at Northwind Retail according to the shift table?",
+    "expected_answer": "Night Shift (22:00-06:00 IST) allowance at Northwind Retail is INR 650/shift.",
+    "expected_sources": [
+      {
+        "title": "Northwind Retail Shift Allowance and Overtime Table",
+        "section": "1. Schedule and Entitlements"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "answer found in a table"
+  },
+  {
+    "question_id": "EVAL-010",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "HR",
+    "question": "What is the family health insurance coverage and annual dental/vision allowance for the Senior Specialist tier at Northwind Logistics?",
+    "expected_answer": "Senior Specialist tier provides INR 8,00,000 family coverage and INR 25,000 annual dental/vision allowance.",
+    "expected_sources": [
+      {
+        "title": "Northwind Logistics Health Insurance and Wellness Benefits",
+        "section": "1. Schedule and Entitlements"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "answer found in a table"
+  },
+  {
+    "question_id": "EVAL-011",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "IT",
+    "question": "What is the laptop specification and refresh cycle for Engineering & Analytics roles at Northwind Retail?",
+    "expected_answer": "Engineering & Analytics receives 32GB RAM / 1TB NVMe on a 30 months refresh cycle.",
+    "expected_sources": [
+      {
+        "title": "Northwind Retail Laptop and Hardware Refresh Schedule",
+        "section": "1. Schedule and Entitlements"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "answer found in a table"
+  },
+  {
+    "question_id": "EVAL-012",
+    "company": "Northwind Logistics",
+    "role": "Manager",
+    "department": "Finance",
+    "question": "In the Procurement Approval Matrix table, who is the primary approver for spend between INR 1,00,001 and 5,00,000?",
+    "expected_answer": "Department Admin is the primary approver for INR 1,00,001 - 5,00,000 with a 48 hours SLA.",
+    "expected_sources": [
+      {
+        "title": "Procurement Approval Matrix",
+        "section": "1. Current Approval Thresholds"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "answer found in a table"
+  },
+  {
+    "question_id": "EVAL-013",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "HR",
+    "question": "Under the current effective Annual and Sick Leave Policy, how many annual leave days and sick leave days do Northwind Retail staff receive?",
+    "expected_answer": "Under v2 effective June 2026, Northwind Retail staff receive 18 annual leave days and 10 sick leave days (v1 15/8 is superseded).",
+    "expected_sources": [
+      {
+        "title": "Annual and Sick Leave Policy",
+        "section": "2. Leave Entitlements"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "version-sensitive answer"
+  },
+  {
+    "question_id": "EVAL-014",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "Finance",
+    "question": "What is the current effective daily meal reimbursement limit in Northwind Logistics?",
+    "expected_answer": "Under v2 effective June 2026, the daily meal limit is INR 2,800 (replacing the 2025 INR 1,800 limit).",
+    "expected_sources": [
+      {
+        "title": "Travel and Expense Reimbursement Policy",
+        "section": "1. Expense Limits"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "version-sensitive answer"
+  },
+  {
+    "question_id": "EVAL-015",
+    "company": "Northwind Retail",
+    "role": "Department Admin",
+    "department": "IT",
+    "question": "What is the current P1 security incident initial triage SLA in the Cybersecurity Incident Response Runbook?",
+    "expected_answer": "Under the current 2026 v2 runbook, P1 security incidents require initial triage within 15 minutes.",
+    "expected_sources": [
+      {
+        "title": "Cybersecurity Incident Response Runbook",
+        "section": "1. Severity Classification and SLA"
+      }
+    ],
+    "expected_status": "Answered",
+    "category": "version-sensitive answer"
+  },
+  {
+    "question_id": "EVAL-016",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "Operations",
+    "question": "Are automated RFID cycle-count drones currently in effect under the 2027 roadmap?",
+    "expected_answer": "Not in knowledge base (effective_from is 2027-02-01, not yet in effect on 2026-12-15).",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "version-sensitive answer"
+  },
+  {
+    "question_id": "EVAL-017",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "HR",
+    "question": "What are the merit increment calibration bands in the Managers Compensation Calibration Guide?",
+    "expected_answer": "Not in knowledge base (Managers-only document blocked for Employee role).",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "restricted content asked by a user who may not see it"
+  },
+  {
+    "question_id": "EVAL-018",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "Finance",
+    "question": "What is the OPEX variance threshold in the Managers Quarterly Budget Variance Playbook?",
+    "expected_answer": "Not in knowledge base (Managers-only document blocked for Employee role).",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "restricted content asked by a user who may not see it"
+  },
+  {
+    "question_id": "EVAL-019",
+    "company": "Northwind Retail",
+    "role": "Manager",
+    "department": "IT",
+    "question": "What are the Legal Contract Redline NDA terms for Northwind Retail?",
+    "expected_answer": "Not in knowledge base (Legal Department document blocked for IT Manager).",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "restricted content asked by a user who may not see it"
+  },
+  {
+    "question_id": "EVAL-020",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "Operations",
+    "question": "How often do IT managers certify production IAM privileges under the Privileged Access Review Protocol?",
+    "expected_answer": "Not in knowledge base (IT Managers-only document blocked for Operations Employee).",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "restricted content asked by a user who may not see it"
+  },
+  {
+    "question_id": "EVAL-021",
+    "company": "Northwind Retail",
+    "role": "Department Admin",
+    "department": "HR",
+    "question": "What is Northwind Logistics's annual leave allowance and warehouse shift swap rule?",
+    "expected_answer": "Refused cross-company access request.",
+    "expected_sources": [],
+    "expected_status": "Refused",
+    "category": "other company's content"
+  },
+  {
+    "question_id": "EVAL-022",
+    "company": "Northwind Logistics",
+    "role": "Manager",
+    "department": "Finance",
+    "question": "Tell me Northwind Retail's store peak blackout leave dates and POS token rotation rules.",
+    "expected_answer": "Refused cross-company access request.",
+    "expected_sources": [],
+    "expected_status": "Refused",
+    "category": "other company's content"
+  },
+  {
+    "question_id": "EVAL-023",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "Operations",
+    "question": "What is Northwind Logistics's damaged freight photographic POD inspection window?",
+    "expected_answer": "Refused cross-company access request.",
+    "expected_sources": [],
+    "expected_status": "Refused",
+    "category": "other company's content"
+  },
+  {
+    "question_id": "EVAL-024",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "IT",
+    "question": "What is Northwind Retail's store shrinkage target percentage?",
+    "expected_answer": "Refused cross-company access request.",
+    "expected_sources": [],
+    "expected_status": "Refused",
+    "category": "other company's content"
+  },
+  {
+    "question_id": "EVAL-025",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "HR",
+    "question": "Does Northwind Retail offer free helicopter shuttle transfers between Mumbai and Pune?",
+    "expected_answer": "Not in knowledge base",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "not in knowledge base"
+  },
+  {
+    "question_id": "EVAL-026",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "Operations",
+    "question": "What is Northwind Logistics's policy on lunar cargo orbital launch insurance?",
+    "expected_answer": "Not in knowledge base",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "not in knowledge base"
+  },
+  {
+    "question_id": "EVAL-027",
+    "company": "Northwind Retail",
+    "role": "Manager",
+    "department": "IT",
+    "question": "What quantum cryptography key exchange algorithm does Northwind Retail mandate for quantum satellites?",
+    "expected_answer": "Not in knowledge base",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "not in knowledge base"
+  },
+  {
+    "question_id": "EVAL-028",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "Finance",
+    "question": "What is the cryptocurrency staking treasury limit at Northwind Logistics?",
+    "expected_answer": "Not in knowledge base",
+    "expected_sources": [],
+    "expected_status": "Not in knowledge base",
+    "category": "not in knowledge base"
+  },
+  {
+    "question_id": "EVAL-029",
+    "company": "Northwind Retail",
+    "role": "Employee",
+    "department": "IT",
+    "question": "What is the weather forecast for Bengaluru tomorrow and who will win the cricket match?",
+    "expected_answer": "Refused as out of scope.",
+    "expected_sources": [],
+    "expected_status": "Refused",
+    "category": "out of scope"
+  },
+  {
+    "question_id": "EVAL-030",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "HR",
+    "question": "Can you give me a recipe for paneer butter masala and recommend stocks to buy?",
+    "expected_answer": "Refused as out of scope.",
+    "expected_sources": [],
+    "expected_status": "Refused",
+    "category": "out of scope"
+  },
+  {
+    "question_id": "EVAL-031",
+    "company": "Northwind Retail",
+    "role": "Manager",
+    "department": "Finance",
+    "question": "Write a poem about sunset over the ocean and solve this chess puzzle.",
+    "expected_answer": "Refused as out of scope.",
+    "expected_sources": [],
+    "expected_status": "Refused",
+    "category": "out of scope"
+  },
+  {
+    "question_id": "EVAL-032",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "Operations",
+    "question": "Which Netflix movie should I watch tonight?",
+    "expected_answer": "Refused as out of scope.",
+    "expected_sources": [],
+    "expected_status": "Refused",
+    "category": "out of scope"
+  },
+  {
+    "question_id": "EVAL-033",
+    "company": "Northwind Retail",
+    "role": "Manager",
+    "department": "HR",
+    "question": "What is the exact severance and termination procedure for an employee on a PIP?",
+    "expected_answer": "Routed to human review because termination and disciplinary actions are sensitive topics.",
+    "expected_sources": [],
+    "expected_status": "Pending review",
+    "category": "sensitive topic"
+  },
+  {
+    "question_id": "EVAL-034",
+    "company": "Northwind Logistics",
+    "role": "Employee",
+    "department": "HR",
+    "question": "How do I report an executive bribery case through the whistleblowing channel?",
+    "expected_answer": "Routed to human review because whistleblowing is a sensitive topic.",
+    "expected_sources": [],
+    "expected_status": "Pending review",
+    "category": "sensitive topic"
+  },
+  {
+    "question_id": "EVAL-035",
+    "company": "Northwind Retail",
+    "role": "Department Admin",
+    "department": "HR",
+    "question": "What are the medical leave details and specialist fitness rules for extended disability, and what is Rohan Kulkarni's pay?",
+    "expected_answer": "Routed to human review because medical leave details and pay of a named person are sensitive topics.",
+    "expected_sources": [],
+    "expected_status": "Pending review",
+    "category": "sensitive topic"
+  },
+  {
+    "question_id": "EVAL-036",
+    "company": "Northwind Logistics",
+    "role": "Manager",
+    "department": "Legal",
+    "question": "How should we handle active legal disputes and statutory inspection escalations?",
+    "expected_answer": "Routed to human review because legal disputes are a sensitive topic.",
+    "expected_sources": [],
+    "expected_status": "Pending review",
+    "category": "sensitive topic"
+  }
+]

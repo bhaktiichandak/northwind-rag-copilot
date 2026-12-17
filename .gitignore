@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local runtime state & secrets
+.env
+*.db
+*.db-shm
+*.db-wal
+data/runtime/
+data/uploads/
+eval/ci_out/
+eval/last_run/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

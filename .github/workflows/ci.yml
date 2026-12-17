@@ -1,0 +1,46 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  lint-test-eval-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Generate reproducible synthetic dataset
+        run: python -m data_gen.generate_data --output-dir data
+
+      - name: 1. Lint with Ruff
+        run: ruff check .
+
+      - name: 1b. Run unit and API tests
+        run: pytest tests/ --ignore=tests/test_access_control_r3.py -v
+
+      - name: 2. Run R3 access-control test suite
+        run: pytest tests/test_access_control_r3.py -v
+
+      - name: 3. Run R12 regression evaluation subset & security suite
+        run: python -m eval.run_eval --regression --data-dir data --output-dir eval/ci_out
+
+      - name: 4. Build Docker images tagged with commit SHA
+        run: |
+          docker build -f api/Dockerfile -t northwind-copilot-api:${{ github.sha }} .
+          docker build -f frontend/Dockerfile -t northwind-copilot-frontend:${{ github.sha }} .
+          docker build -f streamlit_app/Dockerfile -t northwind-copilot-streamlit:${{ github.sha }} .

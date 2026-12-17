@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: copilot-config
+  namespace: northwind-copilot
+data:
+  APP_ENV: "production"
+  LOG_LEVEL: "INFO"
+  ALLOW_DEMO_LOGIN: "true"
+  JWT_ISSUER: "northwind-copilot-auth"
+  JWT_AUDIENCE: "northwind-copilot-api"
+  JWT_EXPIRY_MINUTES: "120"
+  QDRANT_URL: "http://qdrant:6333"
+  QDRANT_COLLECTION: "northwind_chunks"
+  LLM_PROVIDER: "local"
+  EMBEDDING_PROVIDER: "local"
+  LLM_MODEL: "northwind-grounded-local-v1"
+  EMBEDDING_MODEL: "northwind-hybrid-embed-384"
+  RETRIEVAL_TOP_K: "5"
+  RETRIEVAL_CONFIDENCE_THRESHOLD: "0.32"
+  RETRIEVAL_MIN_RELEVANCE: "0.18"
+  LANGGRAPH_MAX_RETRIES: "2"
+  RETRIEVAL_MODE: "improved"
+  SQLITE_DB_PATH: "/app/runtime/copilot.db"
+  DATA_DIR: "/app/data"
+  AUTO_INGEST_ON_STARTUP: "true"
+  API_BASE_URL: "http://api:8000/api/v1"

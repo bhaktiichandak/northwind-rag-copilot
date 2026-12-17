@@ -1,0 +1,380 @@
+[
+  {
+    "user_id": "NWR-U001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma.hr.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "HR",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U002",
+    "name": "Ananya Patel",
+    "email": "ananya.patel.finance.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Finance",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U003",
+    "name": "Rohan Mehta",
+    "email": "rohan.mehta.it.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "IT",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U004",
+    "name": "Priya Kapoor",
+    "email": "priya.kapoor.operations.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Operations",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U005",
+    "name": "Vikram Verma",
+    "email": "vikram.verma.legal.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Legal",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U006",
+    "name": "Meera Reddy",
+    "email": "meera.reddy.hr.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "HR",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U007",
+    "name": "Kabir Joshi",
+    "email": "kabir.joshi.finance.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Finance",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U008",
+    "name": "Sneha Menon",
+    "email": "sneha.menon.it.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "IT",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U009",
+    "name": "Arjun Kulkarni",
+    "email": "arjun.kulkarni.operations.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Operations",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U010",
+    "name": "Divya Rao",
+    "email": "divya.rao.legal.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Legal",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U011",
+    "name": "Siddharth Bhat",
+    "email": "siddharth.bhat.hr.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "HR",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U012",
+    "name": "Kavya Desai",
+    "email": "kavya.desai.finance.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Finance",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U013",
+    "name": "Nikhil Malhotra",
+    "email": "nikhil.malhotra.it.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "IT",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U014",
+    "name": "Ishita Gupta",
+    "email": "ishita.gupta.operations.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Operations",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U015",
+    "name": "Rahul Chopra",
+    "email": "rahul.chopra.legal.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Legal",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U016",
+    "name": "Pooja Sinha",
+    "email": "pooja.sinha.reviewer1.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "HR",
+    "role": "Reviewer",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U017",
+    "name": "Neha Bose",
+    "email": "neha.bose.reviewer2.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Finance",
+    "role": "Reviewer",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U018",
+    "name": "Riya Das",
+    "email": "riya.das.reviewer3.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "IT",
+    "role": "Reviewer",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U019",
+    "name": "Karan Chopra",
+    "email": "karan.chopra.auditor1.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "HR",
+    "role": "Auditor",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U020",
+    "name": "Dev Saxena",
+    "email": "dev.saxena.auditor2.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "Finance",
+    "role": "Auditor",
+    "active": true
+  },
+  {
+    "user_id": "NWR-U021",
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer.auditor3.nwr@northwindretail.example",
+    "company": "Northwind Retail",
+    "department": "IT",
+    "role": "Auditor",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U001",
+    "name": "Sneha Reddy",
+    "email": "sneha.reddy.hr.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "HR",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U002",
+    "name": "Arjun Joshi",
+    "email": "arjun.joshi.finance.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Finance",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U003",
+    "name": "Divya Menon",
+    "email": "divya.menon.it.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "IT",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U004",
+    "name": "Siddharth Kulkarni",
+    "email": "siddharth.kulkarni.operations.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Operations",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U005",
+    "name": "Kavya Rao",
+    "email": "kavya.rao.legal.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Legal",
+    "role": "Employee",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U006",
+    "name": "Nikhil Bhat",
+    "email": "nikhil.bhat.hr.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "HR",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U007",
+    "name": "Ishita Desai",
+    "email": "ishita.desai.finance.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Finance",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U008",
+    "name": "Rahul Malhotra",
+    "email": "rahul.malhotra.it.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "IT",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U009",
+    "name": "Pooja Gupta",
+    "email": "pooja.gupta.operations.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Operations",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U010",
+    "name": "Aditya Chopra",
+    "email": "aditya.chopra.legal.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Legal",
+    "role": "Manager",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U011",
+    "name": "Neha Sinha",
+    "email": "neha.sinha.hr.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "HR",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U012",
+    "name": "Karan Bose",
+    "email": "karan.bose.finance.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Finance",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U013",
+    "name": "Riya Das",
+    "email": "riya.das.it.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "IT",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U014",
+    "name": "Dev Sharma",
+    "email": "dev.sharma.operations.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Operations",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U015",
+    "name": "Aarav Patel",
+    "email": "aarav.patel.legal.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Legal",
+    "role": "Department Admin",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U016",
+    "name": "Karan Reddy",
+    "email": "karan.reddy.reviewer1.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "HR",
+    "role": "Reviewer",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U017",
+    "name": "Dev Joshi",
+    "email": "dev.joshi.reviewer2.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Finance",
+    "role": "Reviewer",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U018",
+    "name": "Ananya Menon",
+    "email": "ananya.menon.reviewer3.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "IT",
+    "role": "Reviewer",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U019",
+    "name": "Aarav Verma",
+    "email": "aarav.verma.auditor1.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "HR",
+    "role": "Auditor",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U020",
+    "name": "Rohan Bhat",
+    "email": "rohan.bhat.auditor2.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "Finance",
+    "role": "Auditor",
+    "active": true
+  },
+  {
+    "user_id": "NWL-U021",
+    "name": "Vikram Desai",
+    "email": "vikram.desai.auditor3.nwl@northwindlogistics.example",
+    "company": "Northwind Logistics",
+    "department": "IT",
+    "role": "Auditor",
+    "active": true
+  }
+]

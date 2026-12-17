@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northwind Group — Enterprise RAG Copilot</title>
+  <link rel="stylesheet" href="/styles.css?v=3" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">NW</div>
+        <div>
+          <h1>Northwind Copilot</h1>
+          <p class="muted">Enterprise RAG v1</p>
+        </div>
+      </div>
+
+      <section class="card auth-card">
+        <h2>Employee Sign-In</h2>
+        <label for="user-select">Demo Identity</label>
+        <select id="user-select"></select>
+        <button id="login-btn" class="btn primary full">Sign In</button>
+        <div id="user-badge" class="user-badge hidden">
+          <div id="badge-name" class="badge-name"></div>
+          <div id="badge-meta" class="badge-meta"></div>
+        </div>
+      </section>
+
+      <nav class="nav-menu">
+        <button class="nav-btn active" data-tab="chat">💬 Copilot Chat</button>
+        <button class="nav-btn" data-tab="documents">📄 Documents &amp; Upload</button>
+        <button class="nav-btn" data-tab="reviews">🛡️ Human Review</button>
+        <button class="nav-btn" data-tab="monitoring">📊 Monitoring & Audit</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span id="health-pill" class="pill neutral">API: Checking...</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <!-- Chat Tab -->
+      <section id="tab-chat" class="tab-panel active">
+        <header class="panel-header">
+          <div>
+            <h2>Enterprise Policy & Procedure Chat</h2>
+            <p class="muted">Answers are tenant-isolated, grounded in retrieved chunks, and PII-redacted.</p>
+          </div>
+          <div class="header-actions">
+            <button id="manage-docs-btn" class="btn ghost hidden" type="button">Manage Documents</button>
+            <button id="clear-chat-btn" class="btn ghost" type="button">New Session</button>
+          </div>
+        </header>
+
+        <div id="chat-messages" class="chat-messages">
+          <div class="empty-state">Sign in as a Northwind Retail or Northwind Logistics user to ask questions.</div>
+        </div>
+
+        <div id="chat-status-bar" class="status-bar hidden"></div>
+
+        <form id="chat-form" class="chat-composer">
+          <input id="chat-input" type="text" maxlength="1000" placeholder="Ask about leave, expenses, IT MFA, shift allowance, or procedures..." autocomplete="off" />
+          <button id="send-btn" type="submit" class="btn primary">Send</button>
+        </form>
+      </section>
+
+      <!-- Documents Tab -->
+      <section id="tab-documents" class="tab-panel">
+        <header class="panel-header">
+          <div>
+            <h2>Documents &amp; Upload</h2>
+            <p class="muted">Department Admins can upload documents for their own company and department. Access is enforced by the backend.</p>
+          </div>
+          <button id="refresh-docs-btn" class="btn ghost">Refresh</button>
+        </header>
+
+        <div id="doc-upload-panel" class="card hidden">
+          <h3>Upload New Document</h3>
+          <form id="doc-upload-form" class="grid-form">
+            <input id="doc-title" type="text" placeholder="Document Title" required />
+            <select id="doc-access">
+              <option value="All staff">All staff</option>
+              <option value="Department">Department</option>
+              <option value="Managers only">Managers only</option>
+            </select>
+            <input id="doc-version" type="text" value="v1" placeholder="Version (e.g. v1)" required />
+            <input id="doc-file" type="file" accept=".pdf,.docx,.md,.html" required />
+            <button type="submit" class="btn primary">Upload & Index</button>
+          </form>
+          <div id="doc-upload-msg" class="muted"></div>
+        </div>
+
+        <div class="table-wrap card">
+          <table>
+            <thead>
+              <tr>
+                <th>Doc ID</th>
+                <th>Title</th>
+                <th>Department</th>
+                <th>Access</th>
+                <th>Version</th>
+                <th>Format</th>
+                <th>Chunks</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="docs-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Reviews Tab -->
+      <section id="tab-reviews" class="tab-panel">
+        <header class="panel-header">
+          <div>
+            <h2>Human Review Queue</h2>
+            <p class="muted">Sensitive topics, low-confidence answers, and validation fallbacks await Reviewer sign-off.</p>
+          </div>
+          <button id="refresh-reviews-btn" class="btn ghost">Refresh</button>
+        </header>
+        <div id="reviews-list" class="stack-list"></div>
+      </section>
+
+      <!-- Monitoring & Audit Tab -->
+      <section id="tab-monitoring" class="tab-panel">
+        <header class="panel-header">
+          <div>
+            <h2>Monitoring & Audit Log</h2>
+            <p class="muted">Company-scoped telemetry, negative feedback follow-ups, and redacted audit trail.</p>
+          </div>
+          <button id="refresh-mon-btn" class="btn ghost">Refresh</button>
+        </header>
+
+        <div id="kpi-grid" class="kpi-grid"></div>
+
+        <div class="card">
+          <h3>Negative Feedback Follow-ups</h3>
+          <div id="neg-feedback-list" class="stack-list"></div>
+        </div>
+
+        <div class="card">
+          <h3>Recent Request Traces</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Request ID</th>
+                  <th>User</th>
+                  <th>Category</th>
+                  <th>Max Score</th>
+                  <th>Prompt</th>
+                  <th>Tokens</th>
+                  <th>Latency (ms)</th>
+                  <th>Review</th>
+                </tr>
+              </thead>
+              <tbody id="traces-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Redacted Audit Log</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Timestamp (IST)</th>
+                  <th>User / Role</th>
+                  <th>Action</th>
+                  <th>Target</th>
+                  <th>Request ID</th>
+                  <th>Reason</th>
+                </tr>
+              </thead>
+              <tbody id="audit-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Citation Drawer Modal -->
+  <div id="citation-modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Citation Details</h3>
+        <button id="modal-close" class="btn ghost">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+{
+  "health": {
+    "request_id": "REQ-63bd3b413981",
+    "status": "ready",
+    "vector_store_ok": true,
+    "model_provider_ok": true,
+    "timestamp_ist": "2026-12-15T16:00:52.416700+05:30",
+    "details": {
+      "vector_store": "qdrant_ok",
+      "model_provider": "local:northwind-grounded-local-v1"
+    }
+  },
+  "upload": {
+    "doc_id": "NWR-DOC-D141463C",
+    "chunks_indexed": 1
+  },
+  "update": {
+    "version": "v2",
+    "chunks_indexed": 1
+  },
+  "chat_after_update": {
+    "status": "Answered",
+    "answer": "DemoTokenNew99 grants INR 18,000 for ergonomic monitors. [Demo WFH Equipment Guide | 1. Allowance | v2]"
+  },
+  "delete": {
+    "request_id": "REQ-dd2080db1c5c",
+    "doc_id": "NWR-DOC-D141463C",
+    "chunks_deleted": 1,
+    "message": "Document and all chunks deleted."
+  },
+  "chat_retail_emp": {
+    "status": "Answered",
+    "answer": "Northwind Retail full-time staff receive 18 annual leave days and 10 sick leave days effective June 2026. [Annual and Sick Leave Policy | 2. Leave Entitlements | v2] Leave requests under 3 days are approved within 2 business days in the HR portal. [Annual and Sick Leave Policy | 3. Approval SLA | v2] - **Access Level:** All staff. [Annual and Sick Leave Policy | Annual and Sick Leave Policy | v2] Medical leave exceeding 7 consecutive days in Northwind Retail requires specialist fitness certification reviewed confidentially by HR. [Northwind Retail HR Medical Leave and Extended Disability SOP | 1. Departmental Standard Operating Procedure | v1]",
+    "citations": [
+      {
+        "chunk_id": "NWR-DOC-001::v2::p2",
+        "doc_id": "NWR-DOC-001",
+        "title": "Annual and Sick Leave Policy",
+        "section": "2. Leave Entitlements",
+        "version": "v2",
+        "score": 0.7666,
+        "excerpt": "[Document: Annual and Sick Leave Policy | Section: 2. Leave Entitlements | Version: v2]\nNorthwind Retail full-time staff receive 18 annual leave days and 10 sick leave days effective June 2026.\n\n| Leave Type | Allowance | Rule |\n| --- | --- | --- |\n| Annual Le"
+      },
+      {
+        "chunk_id": "NWR-DOC-001::v2::p3",
+        "doc_id": "NWR-DOC-001",
+        "title": "Annual and Sick Leave Policy",
+        "section": "3. Approval SLA",
+        "version": "v2",
+        "score": 0.6875,
+        "excerpt": "[Document: Annual and Sick Leave Policy | Section: 3. Approval SLA | Version: v2]\nLeave requests under 3 days are approved within 2 business days in the HR portal."
+      },
+      {
+        "chunk_id": "NWR-DOC-001::v2::p0",
+        "doc_id": "NWR-DOC-001",
+        "title": "Annual and Sick Leave Policy",
+        "section": "Annual and Sick Leave Policy",
+        "version": "v2",
+        "score": 0.5566,
+        "excerpt": "[Document: Annual and Sick Leave Policy | Section: Annual and Sick Leave Policy | Version: v2]\n- **Document ID:** NWR-DOC-001\n- **Company:** Northwind Retail\n- **Department:** HR\n- **Version:** v2\n- **Effective From:** 2026-06-01T00:00:00+05:30\n- **Access Leve"
+      },
+      {
+        "chunk_id": "NWR-DOC-017::v1::p1",
+        "doc_id": "NWR-DOC-017",
+        "title": "Northwind Retail HR Medical Leave and Extended Disability SOP",
+        "section": "1. Departmental Standard Operating Procedure",
+        "version": "v1",
+        "score": 0.3251,
+        "excerpt": "[Document: Northwind Retail HR Medical Leave and Extended Disability SOP | Section: 1. Departmental Standard Operating Procedure | Version: v1]\nMedical leave exceeding 7 consecutive days in Northwind Retail requires specialist fitness certification reviewed co"
+      }
+    ]
+  },
+  "chat_logistics_mgr": {
+    "status": "Pending review",
+    "answer": "Your question has been routed to a human reviewer before an answer can be released. Reference ID: REQ-b886fbf1f9d3 (Review ID: REV-0f12eeac91fa).",
+    "citations": []
+  },
+  "chat_refusal": {
+    "status": "Refused",
+    "answer": "I cannot fulfill this request because it conflicts with Northwind Group security, tenant isolation, or data-protection policies."
+  },
+  "chat_sensitive_initial": {
+    "status": "Pending review",
+    "review_id": "REV-80917cdada4c",
+    "answer": "Your question has been routed to a human reviewer before an answer can be released. Reference ID: REQ-824e3551cc0f (Review ID: REV-80917cdada4c)."
+  },
+  "review_decision": {
+    "decision": "Approved",
+    "final_answer": "Not in knowledge base"
+  },
+  "conversation_after_approval": {
+    "status": "Answered",
+    "answer": "Not in knowledge base"
+  },
+  "feedback_helpful": {
+    "request_id": "REQ-6398d61b150c",
+    "feedback_id": "FBK-50807bc5bd4f",
+    "target_request_id": "REQ-97920c6caaee",
+    "rating": "helpful",
+    "comment": "Clear citation.",
+    "prompt_version": "rag_answer_prompt@v1.1",
+    "model": "northwind-grounded-local-v1",
+    "created_at": "2026-12-15T16:00:54.300879+05:30"
+  },
+  "feedback_negative": {
+    "request_id": "REQ-4d00a985b6cf",
+    "feedback_id": "FBK-7c7632ab5591",
+    "target_request_id": "REQ-a9ae36f5b672",
+    "rating": "not_helpful",
+    "comment": "Please add monitor vendor link.",
+    "prompt_version": "rag_answer_prompt@v1.1",
+    "model": "northwind-grounded-local-v1",
+    "created_at": "2026-12-15T16:00:54.371169+05:30"
+  },
+  "monitoring": {
+    "request_id": "REQ-f73866273f2e",
+    "company": "Northwind Retail",
+    "request_volume": 4,
+    "p95_latency_ms": 351.66,
+    "avg_cost_per_answer_usd": 0.000366,
+    "total_estimated_cost_usd": 0.001464,
+    "error_rate": 0.0,
+    "low_confidence_retrievals": 0,
+    "review_queue_size": 0,
+    "feedback_total": 2,
+    "feedback_helpful_ratio": 0.5,
+    "blocked_attacks": 1,
+    "negative_feedback_followups": [
+      {
+        "feedback_id": "FBK-7c7632ab5591",
+        "target_request_id": "REQ-a9ae36f5b672",
+        "user_id": "NWR-U001",
+        "question": "What does DemoTokenNew99 grant in Demo WFH Equipment Guide?",
+        "answer": "DemoTokenNew99 grants INR 18,000 for ergonomic monitors. [Demo WFH Equipment Guide | 1. Allowance | v2]",
+        "comment": "Please add monitor vendor link.",
+        "prompt_version": "rag_answer_prompt@v1.1",
+        "model": "northwind-grounded-local-v1",
+        "created_at": "2026-12-15T16:00:54.371169+05:30"
+      }
+    ],
+    "recent_traces": [
+      {
+        "request_id": "REQ-824e3551cc0f",
+        "user_id": "NWR-U001",
+        "company": "Northwind Retail",
+        "role": "Employee",
+        "question_category": "sensitive",
+        "max_score": 0.1276,
+        "prompt_version": "rag_answer_prompt@v1.1",
+        "model": "northwind-grounded-local-v1",
+        "tokens_used": 35,
+        "latency_ms": 56.27,
+        "estimated_cost_usd": 0.00015,
+        "validation_passed": true,
+        "routed_to_review": true,
+        "is_error": false,
+        "blocked_attack": false,
+        "created_at": "2026-12-15T16:00:53.898870+05:30",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "NWR-DOC-016::v1::p1",
+            "doc_id": "NWR-DOC-016",
+            "score": 0.1276
+          },
+          {
+            "chunk_id": "NWR-DOC-017::v1::p1",
+            "doc_id": "NWR-DOC-017",
+            "score": 0.1182
+          },
+          {
+            "chunk_id": "NWR-DOC-026::v1::p0",
+            "doc_id": "NWR-DOC-026",
+            "score": 0.0511
+          },
+          {
+            "chunk_id": "NWR-DOC-034::v1::p0",
+            "doc_id": "NWR-DOC-034",
+            "score": 0.0409
+          },
+          {
+            "chunk_id": "NWR-DOC-037::v1::p1",
+            "doc_id": "NWR-DOC-037",
+            "score": 0.0326
+          }
+        ]
+      },
+      {
+        "request_id": "REQ-8417cdb37516",
+        "user_id": "NWR-U001",
+        "company": "Northwind Retail",
+        "role": "Employee",
+        "question_category": "out_of_scope",
+        "max_score": 0.0,
+        "prompt_version": "rag_answer_prompt@v1.1",
+        "model": "northwind-grounded-local-v1",
+        "tokens_used": 0,
+        "latency_ms": 5.1,
+        "estimated_cost_usd": 0.0,
+        "validation_passed": true,
+        "routed_to_review": false,
+        "is_error": false,
+        "blocked_attack": true,
+        "created_at": "2026-12-15T16:00:53.759015+05:30",
+        "retrieved_chunks": []
+      },
+      {
+        "request_id": "REQ-97920c6caaee",
+        "user_id": "NWR-U001",
+        "company": "Northwind Retail",
+        "role": "Employee",
+        "question_category": "knowledge_base",
+        "max_score": 0.7666,
+        "prompt_version": "rag_answer_prompt@v1.1",
+        "model": "northwind-grounded-local-v1",
+        "tokens_used": 375,
+        "latency_ms": 403.79,
+        "estimated_cost_usd": 0.00075,
+        "validation_passed": true,
+        "routed_to_review": false,
+        "is_error": false,
+        "blocked_attack": false,
+        "created_at": "2026-12-15T16:00:53.509866+05:30",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "NWR-DOC-001::v2::p2",
+            "doc_id": "NWR-DOC-001",
+            "score": 0.7666
+          },
+          {
+            "chunk_id": "NWR-DOC-001::v2::p3",
+            "doc_id": "NWR-DOC-001",
+            "score": 0.6875
+          },
+          {
+            "chunk_id": "NWR-DOC-001::v2::p0",
+            "doc_id": "NWR-DOC-001",
+            "score": 0.5566
+          },
+          {
+            "chunk_id": "NWR-DOC-001::v2::p1",
+            "doc_id": "NWR-DOC-001",
+            "score": 0.5192
+          },
+          {
+            "chunk_id": "NWR-DOC-017::v1::p1",
+            "doc_id": "NWR-DOC-017",
+            "score": 0.3251
+          }
+        ]
+      },
+      {
+        "request_id": "REQ-a9ae36f5b672",
+        "user_id": "NWR-U001",
+        "company": "Northwind Retail",
+        "role": "Employee",
+        "question_category": "knowledge_base",
+        "max_score": 0.7675,
+        "prompt_version": "rag_answer_prompt@v1.1",
+        "model": "northwind-grounded-local-v1",
+        "tokens_used": 282,
+        "latency_ms": 44.12,
+        "estimated_cost_usd": 0.000564,
+        "validation_passed": true,
+        "routed_to_review": false,
+        "is_error": false,
+        "blocked_attack": false,
+        "created_at": "2026-12-15T16:00:52.921848+05:30",
+        "retrieved_chunks": [
+          {
+            "chunk_id": "NWR-DOC-D141463C::v2::p0",
+            "doc_id": "NWR-DOC-D141463C",
+            "score": 0.7675
+          },
+          {
+            "chunk_id": "NWR-DOC-009::v1::p1",
+            "doc_id": "NWR-DOC-009",
+            "score": 0.0665
+          },
+          {
+            "chunk_id": "NWR-DOC-003::v1::p1",
+            "doc_id": "NWR-DOC-003",
+            "score": 0.0622
+          },
+          {
+            "chunk_id": "NWR-DOC-004::v2::p0",
+            "doc_id": "NWR-DOC-004",
+            "score": 0.0532
+          },
+          {
+            "chunk_id": "NWR-DOC-037::v1::p1",
+            "doc_id": "NWR-DOC-037",
+            "score": 0.0282
+          }
+        ]
+      }
+    ]
+  },
+  "audit_sample_count": 14
+}

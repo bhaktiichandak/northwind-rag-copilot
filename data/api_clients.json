@@ -1,0 +1,44 @@
+[
+  {
+    "client_id": "NWR-SVC-PORTAL",
+    "company": "Northwind Retail",
+    "name": "Northwind Retail Intranet Portal Bot",
+    "allowed_endpoints": [
+      "/api/v1/chat",
+      "/api/v1/feedback",
+      "/api/v1/health"
+    ],
+    "active": true
+  },
+  {
+    "client_id": "NWR-SVC-SYNC",
+    "company": "Northwind Retail",
+    "name": "Northwind Retail Knowledge Sync Connector",
+    "allowed_endpoints": [
+      "/api/v1/documents",
+      "/api/v1/health"
+    ],
+    "active": true
+  },
+  {
+    "client_id": "NWL-SVC-PORTAL",
+    "company": "Northwind Logistics",
+    "name": "Northwind Logistics Intranet Portal Bot",
+    "allowed_endpoints": [
+      "/api/v1/chat",
+      "/api/v1/feedback",
+      "/api/v1/health"
+    ],
+    "active": true
+  },
+  {
+    "client_id": "NWL-SVC-SYNC",
+    "company": "Northwind Logistics",
+    "name": "Northwind Logistics Knowledge Sync Connector",
+    "allowed_endpoints": [
+      "/api/v1/documents",
+      "/api/v1/health"
+    ],
+    "active": true
+  }
+]
